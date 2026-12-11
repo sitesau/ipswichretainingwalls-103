@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1195,
+  "structure": "umbrella",
+  "slug": "ipswichretainingwalls-103",
+  "project": "retaining-wall-builders-ipswich-faq-9ebe5468a6864e347c8a5036b4e",
+  "parent_t1_ref": "ipswichretainingwalls-151",
+  "node_role": "feeder",
+  "money_target": "ipswichretainingwalls.com",
+  "primary_kw": "retaining wall builders ipswich faq",
+  "intended_url": "https://sitesau.github.io/ipswichretainingwalls-103/",
+  "tier": "T2",
+  "writeback_nonce": "27f63f53540beba4",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/retaining-wall-builders-ipswich-5bd8c54ba90da5428d0adc8265575a0/",
+      "anchor": "this page",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
